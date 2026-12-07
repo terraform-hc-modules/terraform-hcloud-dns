@@ -82,6 +82,10 @@ No resources.
 | <a name="output_zone_name"></a> [zone\_name](#output\_zone\_name) | Name of the zone. |
 <!-- END_TF_DOCS -->
 
+## Maintainers
+
+Maintained by [CloudDrove](https://clouddrove.com/open-source): 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.
+
 ## License
 
 Mozilla Public License 2.0
